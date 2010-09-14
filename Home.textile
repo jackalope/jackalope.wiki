@@ -1,1 +1,1 @@
-Please see https://fosswiki.liip.ch/display/jackalope/Home
+Please see "Jackalope Wiki":https://fosswiki.liip.ch/display/jackalope/Home
