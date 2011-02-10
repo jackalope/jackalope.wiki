@@ -1,0 +1,1 @@
+Placeholder page for content from https://fosswiki.liip.ch/display/jackalope/FAQ
