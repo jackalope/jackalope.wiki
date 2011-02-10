@@ -1,1 +1,2 @@
-Please see "Jackalope Wiki":https://fosswiki.liip.ch/display/jackalope/Home
+*We are in progress of moving over all content from the "Jackalope Wiki":https://fosswiki.liip.ch/display/jackalope/Home to Github - so stay tuned...*
+
