@@ -3,8 +3,8 @@
 Feel free to add your links here!
 
 * [Apache Jackrabbit](http://jackrabbit.apache.org/)
-** jackrabbit-dev mailing list [Atom](http://mail-archives.apache.org/mod_mbox/jackrabbit-dev/?format=atom)
-** jackrabbit-users mailing list [Atom](http://mail-archives.apache.org/mod_mbox/jackrabbit-users/?format=atom)
+  * jackrabbit-dev mailing list [Atom](http://mail-archives.apache.org/mod_mbox/jackrabbit-dev/?format=atom)
+  * jackrabbit-users mailing list [Atom](http://mail-archives.apache.org/mod_mbox/jackrabbit-users/?format=atom)
 * [Standalone Jackrabbit Server ](http://jackrabbit.apache.org/jackrabbit-standalone.html)
 * [An Introduction to JCR (for Java)](http://www-128.ibm.com/developerworks/java/library/j-jcr/)
 * Bookmarks and link lists
