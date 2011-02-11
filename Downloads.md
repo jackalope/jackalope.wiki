@@ -17,4 +17,4 @@ A tutorial is available at http://wiki.github.com/symfony-cmf/symfony-cmf/settin
 
 # Logo
 
-{attachments}
+The logos are yet to find here: [[https://fosswiki.liip.ch/display/jackalope/Downloads]]
