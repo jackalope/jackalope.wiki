@@ -8,10 +8,10 @@ Feel free to add your links here!
 * [Standalone Jackrabbit Server ](http://jackrabbit.apache.org/jackrabbit-standalone.html)
 * [An Introduction to JCR (for Java)](http://www-128.ibm.com/developerworks/java/library/j-jcr/)
 * Bookmarks and link lists
-** [JackRabbit link list](http://wiki.apache.org/jackrabbit/JcrLinks)
-** http://delicious.com/chregu/jcr
+  * [JackRabbit link list](http://wiki.apache.org/jackrabbit/JcrLinks)
+  * http://delicious.com/chregu/jcr
 * Jackalope Slides
-** [OpenExpo presentation, 2009/09/23](http://slides.liip.ch/img/documents/20090923_jackalope_openexpo.pdf)
-** [Liip TechDay presentation, 2009/07/01](http://slides.liip.ch/img/documents/20090701-ebi-jackalope.pdf)
+  * [OpenExpo presentation, 2009/09/23](http://slides.liip.ch/img/documents/20090923_jackalope_openexpo.pdf)
+  * [Liip TechDay presentation, 2009/07/01](http://slides.liip.ch/img/documents/20090701-ebi-jackalope.pdf)
 * Jackalope blog entries
-** [http://blog.liip.ch/open-source/jackalope/]
+ * [http://blog.liip.ch/open-source/jackalope/]
