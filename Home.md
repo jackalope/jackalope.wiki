@@ -2,20 +2,21 @@ Jackalope is an open source PHP implementation of the PHPCR API, which is a PHP 
 
 Jackalope's test-driven development aims to provide full client functionality for Apache Jackrabbit, the JCR reference implementation as well as being a base to build a full PHP Content Repository with no Java backend involved. 
 
-## Roadmap
-!https://fosswiki.liip.ch/download/attachments/11501663/jackalope.png?version=3&modificationDate=1287065510000
+# Roadmap
+[[https://fosswiki.liip.ch/download/attachments/11501663/jackalope.png?version=3&modificationDate=1287065510000]]
 
 We currently work on write support to complete the API, which is pretty far by now. Then we have to increase test coverage and improve stability and reliability.
 
 Once the Java binding is fine, we can start working on a pure PHP backend that allows to use PHPCR without any Java component. This will probably not be as performant as the Java binding, but should be good enough for small sites running on servers without the possibility to install Java. With upcoming [[JSR-333|http://jira.liip.ch/browse/JSR-333]], there might be a native backend daemon for JCR that Jackalope could talk to, being even more performant than our current setup with Jackrabbit setup while at the same time even easier to set up.
 
 There is extensive API testing and unit testing, telling what does work and what not:
- * Generic [[PHPCR API Tests|http://bamboo.liip.ch/browse/JACK-API]] - Keep in mind that for the API-Tests, we aim at testing everything, while in reality implementations might not need every special feature.
- * [[Unit Tests for the Jackalope implementation|http://bamboo.liip.ch/browse/JACK-JACKOBJ]]
+
+* Generic [[PHPCR API Tests|http://bamboo.liip.ch/browse/JACK-API]] - Keep in mind that for the API-Tests, we aim at testing everything, while in reality implementations might not need every special feature.
+* [[Unit Tests for the Jackalope implementation|http://bamboo.liip.ch/browse/JACK-JACKOBJ]]
 
 A list of open tasks is here: https://jira.liip.ch/browse/JACK
 
-## Background
+# Background
 
 Jackalope builds a bridge between the Content Repository as a critical piece of enterprise IT (i.e. the Java world) and the world of agile web development with PHP. This best-of-breed approach offers enterprises a unique way to sustainably connect to today's largely PHP-driven world of social media, mashups and to a wide area of lean, light-weight frontend technologies.
 
