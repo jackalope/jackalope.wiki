@@ -14,4 +14,4 @@ Feel free to add your links here!
   * [OpenExpo presentation, 2009/09/23](http://slides.liip.ch/img/documents/20090923_jackalope_openexpo.pdf)
   * [Liip TechDay presentation, 2009/07/01](http://slides.liip.ch/img/documents/20090701-ebi-jackalope.pdf)
 * Jackalope blog entries
- * [http://blog.liip.ch/open-source/jackalope/]
+  * [[http://blog.liip.ch/open-source/jackalope/]]
