@@ -1,5 +1,8 @@
-
 # Frequently asked questions
+
+## _What is the difference between JCR and PHPCR?_
+
+PHPCR is an attempt to port the Java Content Repository (defined by Java Interfaces) to PHP. The port is done in the spirit and not to the letter. PHPCR has "phpized" the API to make it more usable in PHP. See [[JCR to PHPCR in code documentation|https://github.com/jackalope/phpcr/blob/master/doc/JCR_TO_PHPCR.txt]] for a full list what is different.
 
 ## _What is the relation between JCR and CMIS?_
 They are handling the similar issues on different levels, and are therefore mostly complementary. JCR is said to be more mature currently.
