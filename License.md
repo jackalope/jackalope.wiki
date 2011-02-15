@@ -1,4 +1,4 @@
-All code for this project is and will be released under the [Apache License, Version 2.0|http://www.apache.org/licenses/LICENSE-2.0.html] (except stated otherwise, eg. 3rd party libraries)
+All code for this project is and will be released under the [[Apache License, Version 2.0|http://www.apache.org/licenses/LICENSE-2.0.html]] (except stated otherwise, eg. 3rd party libraries)
 
 If you want to include 3rd party libraries into the project, please make sure the license is compatible to the Apache License and put the library into a vendor folder. If in doubt, ask on the mailinglist (see [[Collaboration]]).
 
