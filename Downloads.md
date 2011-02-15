@@ -14,3 +14,10 @@ When the project further matures a read-only subversion proxy may be set up for 
 
 See the README included in the code on how to set things up. 
 A tutorial is available at http://wiki.github.com/symfony-cmf/symfony-cmf/setting-up-jackalope
+
+# Downloads
+
+To hack on Jackalope, you might want to read the documentation of the protocol used between Jackalope and the Jackrabbit backend. We have 2 files to download:
+
+* [[jcr-webdav.doc|https://fosswiki.liip.ch/download/attachments/11501816/jcr-webdav_read.doc]]
+* [[jcr-webdav-protocol.doc|https://fosswiki.liip.ch/download/attachments/11501816/JCR_Webdav_Protocol.doc]]
