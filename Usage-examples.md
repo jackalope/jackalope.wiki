@@ -1,4 +1,4 @@
-# Inject custom headers into the connection to jackrabbit (i.e. for load balancing)
+# Load Balancing clustered jackrabbit backend
 
 We have a project with 2 jackrabbit instances (clustered) and a nginx loadbalancer in front of them. All requests from one session should go to the same jackrabbit, to be saved upon Session::save(). We now do sticky sessions on the nginx, with the help of a custom header.
 
