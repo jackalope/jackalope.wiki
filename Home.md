@@ -4,7 +4,7 @@ Jackalope's test-driven development aims to provide full client functionality fo
 
 * [[Downloads]]
 * [[Collaboration]]
-* [[FAQ]]
+* [[FAQ]] | [[Usage Examples]]
 * [[License]]
 * [[Links]]
 
