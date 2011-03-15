@@ -4,7 +4,7 @@ We have a project with 2 jackrabbit instances (clustered) and a nginx loadbalanc
 
     $factory = new Jackalope\Factory();
     $transport =  $factory->get('Transport\Davex\Client', array($server));
-    $transport->addDefaultHeaders(array("X-Jackalope-Session: " . rand(0,1000)));
+    $transport->addDefaultHeader("X-Jackalope-Session: " . rand(0,1000));
     $repo = new \Jackalope\Repository($factory, null, $transport);
 
 If you want to have unique sessions, you could do something more elaborate for the cookie, but for our use case, the important thing is just that all requests of one jackalope session go to the same jackrabbit backend.
