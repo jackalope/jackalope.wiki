@@ -10,3 +10,5 @@ $repo = new \Jackalope\Repository($factory, null, $transport);
 ```
 
 Jackrabbit supports that just fine, your proxy may not, please test (if it doesn't support, you'll see a 2 second delay on PUT and POST and similar requests)
+
+See http://groups.google.com/group/jackalope-dev/browse_thread/thread/217662beecac3b6 for the discussion on the mailinglist.
