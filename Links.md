@@ -16,3 +16,4 @@ Feel free to add your links here!
 * Jackalope blog entries
   * [[http://blog.liip.ch/open-source/jackalope/]]
 * [[PHPCR API documentation|http://phpcr.github.com/doc/html/index.html]]
+* [[A patched Jackrabbit for Jackalope|http://patched-jackrabbit.s3-website-eu-west-1.amazonaws.com/]]
