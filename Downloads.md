@@ -8,7 +8,9 @@ You can also clone the project with Git by running:
 
     $ git clone git://github.com/jackalope/jackalope.git
 
-When the project further matures a read-only subversion proxy may be set up for your convenience.
+You can also use the subversion read-only repository:
+
+    $ svn checkout http://svn.github.com/jackalope/jackalope.git
 
 # Setup
 
