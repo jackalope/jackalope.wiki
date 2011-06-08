@@ -1,6 +1,6 @@
-# Download and install
+h1. Download and install
 
-# Source Code
+h2. Source Code
 
 * Clone the project with git by running:
 ```git clone git://github.com/jackalope/jackalope.git
@@ -10,7 +10,7 @@ git submodule update
 
 * You can also download the latest source of project in either [zip](http://github.com/jackalope/jackalope/zipball/master) or [tar](http://github.com/jackalope/jackalope/tarball/master) formats.
 
-# Setup Jackrabbit
+h2. Setup Jackrabbit
 
 See [[Running a Jackrabbit server]]
 
@@ -21,7 +21,7 @@ The default configuration assumes that jackrabbit runs on localhost, port 8080.
 Unpack and copy the tests directory into your jackrabbit/workspaces/ directory
 
 
-# Run the tests
+h2. Run the tests
 * *Run phpunit* from the api-tests directory. You might get a very few errors now and then as we are still in development, but the vast majority of tests should succeed.
 
 
@@ -41,7 +41,7 @@ Stack trace:
 ```
 Check that you have copied correctly the tests workspace into your jackrabbit/workspace directory *and* that you restarted the jackrabbit server afterwards
 
-# Implementation Documentation
+h2. Implementation Documentation
 
 To hack on Jackalope, you might want to read the documentation of the protocol used between Jackalope and the Jackrabbit backend. We have 2 files to download:
 
