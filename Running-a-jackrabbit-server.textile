@@ -1,0 +1,40 @@
+<h2>Installing</h2>
+
+Make sure you have a Java Virtual Machine installed on your computer. If not, you can grab one from here: "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
+
+Download the latest version of Jackrabbit from here
+"http://patched-jackrabbit.s3-website-eu-west-1.amazonaws.com/":http://patched-jackrabbit.s3-website-eu-west-1.amazonaws.com/
+
+(the 2.2.x branch of apache doesn't have some critical patches we need, see "README.jackalope.patches.md":https://github.com/jackalope/jackrabbit/blob/2.2-jackalope/README.jackalope.patches.md for the details)
+
+Then, in the folder where you downloaded the .jar file, just launch it
+
+<pre>
+<code>
+java -jar jackrabbit-standalone-2.2.7-jackalope-SNAPSHOT.jar
+</code>
+</pre>
+
+By default the server is listening on the 8080 port, you can change this by specifying the port on the command line.
+
+<pre>
+<code>
+java -jar jackrabbit-standalone-2.2.7-jackalope-SNAPSHOT.jar --port 8888
+</code>
+</pre>
+
+<h2>Populating sample content</h2>
+
+Jackrabbit provides a web interface running on http://localhost:8080 (change the port with your own if needed). In the "default workspace" part on the left you'll find a "Populate" link. Go there and populate your workspace with some sample contents. Note that this will not be useable with the Cmf bundles from the sandbox.
+
+Here you go! You have a working JCR backend on your computer.
+
+<h2>Browsing content</h2>
+
+In the "default workspace" part you'll find a "Browse" link. Just put any username and password combination and the server will let you browse the content.
+
+<h2>Browsing content with the phpcrbrowser</h2>
+
+There's a PHP application called phpcrbrowser, which allows you to browse your jackrabbit repository within a browser a little bit more convenient than the method provided by Jackrabbit. Get it at "https://github.com/symfony-cmf/phpcrbrowser":https://github.com/symfony-cmf/phpcrbrowser
+
+It's written in Liip's "old" framework Okapi, but uses Jackalope as the transport layer. 
