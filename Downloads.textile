@@ -17,12 +17,15 @@ See [[Running a Jackrabbit server]]
 
 The default configuration assumes that jackrabbit runs on localhost, port 8080.
 
-* *Download the test workspace* on the Liip wiki : "https://fosswiki.liip.ch/download/attachments/11501816/test_workspace.tar.bz2":https://fosswiki.liip.ch/download/attachments/11501816/test_workspace.tar.bz2
+h3. Test workspace
+* *Either follow the "Jackrabbit Doc":http://jackrabbit.apache.org/jackrabbit-configuration.html#JackrabbitConfiguration-Workspaceconfiguration
+* *Or download the test workspace* on the Liip wiki : "https://fosswiki.liip.ch/download/attachments/11501816/test_workspace.tar.bz2":https://fosswiki.liip.ch/download/attachments/11501816/test_workspace.tar.bz2
 
-Unpack and copy the tests directory into your jackrabbit/workspaces/ directory
+Unpack and copy the tests directory into your jackrabbit/workspaces/ directory. Then *restart jackrabbit*.
 
 
 h2. Run the tests
+* Make sure jackrabbit is running.
 * *Run phpunit* from the api-tests directory. You might get a very few errors now and then as we are still in development, but the vast majority of tests should succeed.
 
 
