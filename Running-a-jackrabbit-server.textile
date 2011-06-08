@@ -5,7 +5,7 @@ Make sure you have a Java Virtual Machine installed on your computer. If not, yo
 Download the latest version of Jackrabbit from here
 "http://patched-jackrabbit.s3-website-eu-west-1.amazonaws.com/":http://patched-jackrabbit.s3-website-eu-west-1.amazonaws.com/
 
-(the 2.2.x branch of apache doesn't have some critical patches we need, see "README.jackalope.patches.md":https://github.com/jackalope/jackrabbit/blob/2.2-jackalope/README.jackalope.patches.md for the details)
+(the 2.2.x branch of apache doesn't have some critical patches we need, see "README.jackalope.patches.md":https://github.com/jackalope/jackrabbit/blob/2.2-jackalope/README.jackalope.patches.md for the details - at some point this info will be outdated and you can hopefully just use the stock jackrabbit-2.3)
 
 Then, in the folder where you downloaded the .jar file, just launch it
 
