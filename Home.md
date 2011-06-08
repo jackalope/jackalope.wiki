@@ -2,9 +2,9 @@ Jackalope is an open source PHP implementation of the [[PHPCR API|https://github
 
 Jackalope's test-driven development aims to provide full client functionality for Apache Jackrabbit, the JCR reference implementation as well as being a base to build a full PHP Content Repository with no Java backend involved. 
 
-* [[Downloads]]
+* [[Download and Setup|Downloads]]
 * [[Collaboration]]
-* [[FAQ]] | [[Usage Examples]]
+* [[FAQ]] | [[Trouble shooting]] | [[Usage Examples]]
 * [[License]]
 * [[Links]]
 
@@ -13,7 +13,7 @@ Jackalope's test-driven development aims to provide full client functionality fo
 
 We currently work on write support to complete the API, which is pretty far by now. Then we have to increase test coverage and improve stability and reliability.
 
-Once the Java binding is fine, we can start working on a pure PHP backend that allows to use PHPCR without any Java component. This will probably not be as performant as the Java binding, but should be good enough for small sites running on servers without the possibility to install Java. With upcoming [[JSR-333|http://jira.liip.ch/browse/JSR-333]], there might be a native backend daemon for JCR that Jackalope could talk to, being even more performant than our current setup with Jackrabbit setup while at the same time even easier to set up.
+There is a branch for a pure PHP backend that allows to use PHPCR without any Java component. The aim is to cover the basic functionality. With upcoming [[JSR-333|http://jira.liip.ch/browse/JSR-333]], there might be a native backend daemon for JCR that Jackalope could talk to, being even more performant than our current setup with Jackrabbit setup while at the same time even easier to set up.
 
 There is extensive API testing and unit testing, telling what does work and what not:
 
