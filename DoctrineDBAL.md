@@ -18,7 +18,7 @@ The API-Testsuite has hooks to implement your own fixture loader, which Doctrine
 
 Example:
 
-<phpunit backupGlobals="false"
+    <phpunit backupGlobals="false"
              backupStaticAttributes="false"
              colors="false"
              convertErrorsToExceptions="true"
