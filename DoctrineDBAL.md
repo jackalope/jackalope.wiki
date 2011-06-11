@@ -36,6 +36,10 @@ Example:
             <var name="jcr.doctrine.loader" value="path/to/doctrine-common/lib/Doctrine/Common/ClassLoader.php" />
             <var name="jcr.doctrine.commondir" value="path/to/doctrine-common/lib" />
             <var name="jcr.doctrine.dbaldir" value="path/to/doctrine-dbal/lib" />
+            <var name="jcr.doctrine.dbal.driver" value="pdo_mysql" />
+            <var name="jcr.doctrine.dbal.username" value="root" />
+            <var name="jcr.doctrine.dbal.password" value="" />
+            <var name="jcr.doctrine.dbal.dbname" value="jcrtests" />
         </php>
 
         <testsuites>
