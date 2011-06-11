@@ -6,6 +6,14 @@ The Jackalope Doctrine transport implements the PHPCR API with a database backen
 
 The target for this transport is to have a "easily getting started" implementation that is however not supporting all the features of JCR completely.
 
+Contents of this wiki page:
+
+* Installation
+* Development: API Test-Workflow
+* Transport Architecture
+* Bootstrapping
+* Sandbox Example
+
 ## Installation
 
 After checking out the Jackalope project and updating the git submodule you have to checkout the DoctrineDBAL branch:
@@ -79,7 +87,7 @@ This will likely cause fatal errors, so you have to restrict the running to spec
 
 Also here there might be fatal errors and lots of failures. Don't be shocked, but we need to catch up with all the features of JCR/Apache Jackalope here to get the failure count down.
 
-## DoctrineDBAL Transport
+## Transport Architecture
 
 The code for the Doctrine transport is located in:
 
