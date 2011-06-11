@@ -16,6 +16,8 @@ The API-Testsuite has hooks to implement your own fixture loader, which Doctrine
 
 ### Create PHPUnit Configuration doctrine.xml 
 
+Put the follwing doctrine.xml into api-test/, adjust the pathes to Doctrine Common and DBAL.
+
 Example:
 
     <phpunit backupGlobals="false"
@@ -79,7 +81,7 @@ Also here there might be fatal errors and lots of failures. Don't be shocked, bu
 
 The code for the Doctrine transport is located in:
 
-   src/Jackalope/Transport/DoctrineDBAL.php
-   src/Jackalope/Transport/Doctrine/RepositorySchema.php
+    src/Jackalope/Transport/DoctrineDBAL.php
+    src/Jackalope/Transport/Doctrine/RepositorySchema.php
 
 The first file contains all the relevant transport code, the second the doctrine schema that is required to run this.
