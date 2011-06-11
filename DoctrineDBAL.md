@@ -14,6 +14,50 @@ After checking out the Jackalope project and updating the git submodule you have
 
 The API-Testsuite has hooks to implement your own fixture loader, which Doctrine does. Since the original API testsuite used JCR Document and SystemViews a converter script that helps with this task. The converted fixtures are written into **api-test/fixtures/doctrine**. The converted fixtures are committed into the repository and only have to be updated if the Document and SystemView fixtures change.
 
+### Create PHPUnit Configuration doctrine.xml 
+
+Example:
+
+<phpunit backupGlobals="false"
+             backupStaticAttributes="false"
+             colors="false"
+             convertErrorsToExceptions="true"
+             convertNoticesToExceptions="true"
+             convertWarningsToExceptions="true"
+             processIsolation="false"
+             stopOnFailure="false"
+             syntaxCheck="false"
+             bootstrap="bootstrap_doctrine.php">
+        <php>
+            <var name="jcr.user" value="admin" />
+            <var name="jcr.pass" value="admin" />
+            <var name="jcr.workspace" value="tests" />
+            <!-- Path to Doctrine stuff for transport -->
+            <var name="jcr.doctrine.loader" value="path/to/doctrine-common/lib/Doctrine/Common/ClassLoader.php" />
+            <var name="jcr.doctrine.commondir" value="path/to/doctrine-common/lib" />
+            <var name="jcr.doctrine.dbaldir" value="path/to/doctrine-dbal/lib" />
+        </php>
+
+        <testsuites>
+            <testsuite name="phpCR">
+                <directory>suite/tests/</directory>
+            </testsuite>
+        </testsuites>
+
+        <filter>
+            <whitelist>
+                <directory>../</directory>
+                <exclude>
+                    <directory>../tests</directory>
+                    <directory>.</directory>
+                    <file>../src/jackalope/transport/curl.php</file>
+                </exclude>
+            </whitelist>
+        </filter>
+    </phpunit>
+
+### Running the tests
+
 You can run the api-tests by calling:
 
     cd api-test
