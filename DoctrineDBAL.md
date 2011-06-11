@@ -1,0 +1,37 @@
+# Doctrine DBAL Transport
+
+There is an ongoing effort to implement a Doctrine DBAL transport for Jackalope. This transport would work with any database supported by Doctrine and have no dependency on Java / Apache Jackrabbit.
+
+The target for this transport is to have a "easily getting started" implementation that is however not supporting all the features of JCR completely.
+
+## Installation
+
+After checking out the Jackalope project and updating the git submodule you have to checkout the DoctrineDBAL branch:
+
+    git checkout -bDoctrineDBAL
+
+## API-Test workflow
+
+The API-Testsuite has hooks to implement your own fixture loader, which Doctrine does. Since the original API testsuite used JCR Document and SystemViews a converter script that helps with this task. The converted fixtures are written into **api-test/fixtures/doctrine**. The converted fixtures are committed into the repository and only have to be updated if the Document and SystemView fixtures change.
+
+You can run the api-tests by calling:
+
+    cd api-test
+    phpunit -c doctrine.xml 
+
+This will likely cause fatal errors, so you have to restrict the running to specific (already working) directories:
+
+    phpunit -c doctrine.xml suite/tests/04_Connecting
+    phpunit -c doctrine.xml suite/tests/05_Reading
+    phpunit -c doctrine.xml suite/tests/10_Writing
+
+Also here there might be fatal errors and lots of failures. Don't be shocked, but we need to catch up with all the features of JCR/Apache Jackalope here to get the failure count down.
+
+## DoctrineDBAL Transport
+
+The code for the Doctrine transport is located in:
+
+   src/Jackalope/Transport/DoctrineDBAL.php
+   src/Jackalope/Transport/Doctrine/RepositorySchema.php
+
+The first file contains all the relevant transport code, the second the doctrine schema that is required to run this.
