@@ -8,7 +8,7 @@ The target for this transport is to have a "easily getting started" implementati
 
 After checking out the Jackalope project and updating the git submodule you have to checkout the DoctrineDBAL branch:
 
-    git checkout -bDoctrineDBAL
+    git checkout DoctrineDBAL
 
 ## API-Test workflow
 
