@@ -18,6 +18,13 @@ Contents of this wiki page:
 
 After checking out the Jackalope project and updating the git submodule you have to checkout the DoctrineDBAL branch:
 
+    git clone git://github.com/doctrine/dbal.git doctrine-dbal
+    cd doctrine-dbal
+    git submodule update --init
+    cd ..
+    git clone git://github.com/jackalope/jackalope.git jackalope
+    cd jackalope
+    git submodule update --init
     git checkout DoctrineDBAL
 
 ## Development: API-Test workflow
