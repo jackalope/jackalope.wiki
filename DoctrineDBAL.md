@@ -48,21 +48,21 @@ Example:
              syntaxCheck="false"
              bootstrap="bootstrap_doctrine.php">
         <php>
-            <var name="jcr.user" value="admin" />
-            <var name="jcr.pass" value="admin" />
-            <var name="jcr.workspace" value="tests" />
+            <var name="phpcr.user" value="admin" />
+            <var name="phpcr.pass" value="admin" />
+            <var name="phpcr.workspace" value="tests" />
             <!-- Path to Doctrine stuff for transport -->
-            <var name="jcr.doctrine.loader" value="path/to/doctrine-common/lib/Doctrine/Common/ClassLoader.php" />
-            <var name="jcr.doctrine.commondir" value="path/to/doctrine-common/lib" />
-            <var name="jcr.doctrine.dbaldir" value="path/to/doctrine-dbal/lib" />
-            <var name="jcr.doctrine.dbal.driver" value="pdo_mysql" />
-            <var name="jcr.doctrine.dbal.username" value="root" />
-            <var name="jcr.doctrine.dbal.password" value="" />
-            <var name="jcr.doctrine.dbal.dbname" value="jcrtests" />
+            <var name="phpcr.doctrine.loader" value="path/to/doctrine-common/lib/Doctrine/Common/ClassLoader.php" />
+            <var name="phpcr.doctrine.commondir" value="path/to/doctrine-common/lib" />
+            <var name="phpcr.doctrine.dbaldir" value="path/to/doctrine-dbal/lib" />
+            <var name="phpcr.doctrine.dbal.driver" value="pdo_mysql" />
+            <var name="phpcr.doctrine.dbal.username" value="root" />
+            <var name="phpcr.doctrine.dbal.password" value="" />
+            <var name="phpcr.doctrine.dbal.dbname" value="phpcr_tests" />
         </php>
 
         <testsuites>
-            <testsuite name="phpCR">
+            <testsuite name="phpcr">
                 <directory>suite/tests/</directory>
             </testsuite>
         </testsuites>
@@ -125,13 +125,13 @@ The first file contains all the relevant transport code, the second the doctrine
     ));
 
     // only necessary on the first run, creates the database:
-    $schema = \Jackalope\Transport\Doctrine\RepositorySchema::create();
+    $schema = \Jackalope\Transport\DoctrineDBAL\RepositorySchema::create();
     foreach ($schema->toSQL($dbConn->getDatabasePlatform()) AS $sql) {
         $dbConn->exec($sql);
     }
 
     // Create Jackalope
-    $transport = new \Jackalope\Transport\Doctrine\DoctrineTransport($dbConn);
+    $transport = new \Jackalope\Transport\DoctrineDBAL\DoctrineDBALTransport($dbConn);
     $repository = new \Jackalope\Repository(null, null, $transport);
 
 ## Creating your first Workspace
