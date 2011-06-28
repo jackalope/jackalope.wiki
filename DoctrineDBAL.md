@@ -29,7 +29,7 @@ After checking out the Jackalope project and updating the git submodule you have
 
 ## Development: API-Test workflow
 
-The API-Testsuite has hooks to implement your own fixture loader, which Doctrine does. Since the original API testsuite used JCR Document and SystemViews a converter script that helps with this task. The converted fixtures are written into **api-test/fixtures/doctrine**. The converted fixtures are committed into the repository and only have to be updated if the Document and SystemView fixtures change.
+The API-Testsuite has hooks to implement your own fixture loader, which Doctrine does. Since the original API testsuite used JCR Document and SystemViews the converter script ``api-test/convert_doctrine_fixtures.php`` helps with this task. The converted fixtures are written into **api-test/fixtures/doctrine**. The converted fixtures are committed into the repository and only have to be updated if the Document and SystemView fixtures change.
 
 ### Create PHPUnit Configuration doctrine.xml 
 
