@@ -15,3 +15,7 @@ what happens in case of potential conflicts?
 * move a node that has changes in the mirror workspace
 * remove a node that has a changed field in the mirror
 * move a node in source that was moved in the mirror
+
+## TODO
+
+have the typo3 people provide their specification to make this suggestion more precise.
