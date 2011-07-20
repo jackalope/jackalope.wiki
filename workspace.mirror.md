@@ -4,7 +4,7 @@ The purpose of this method is to be able to create "copies" of workspaces that d
 
 This would make it possible to work on changes to a "mirrored" workspace even on huge workspaces and more importantly without running into big merging issues and while maintaining the ability to preview the changes.
 
-### Illustration
+### Analogies
 * clone is like an svn branch: we divert from a fix point and have the information to merge it back later
 * mirror is like a patch file: we only store a set of changes against some data. as long as the data does not change to much, the patch will still work.
 
