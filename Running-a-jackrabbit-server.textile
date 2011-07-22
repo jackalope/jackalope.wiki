@@ -11,7 +11,7 @@ Then, in the folder where you downloaded the .jar file, just launch it
 
 <pre>
 <code>
-java -jar jackrabbit-standalone-2.2.7-jackalope-SNAPSHOT.jar
+java -jar jackrabbit-standalone-*.jar
 </code>
 </pre>
 
@@ -19,9 +19,11 @@ By default the server is listening on the 8080 port, you can change this by spec
 
 <pre>
 <code>
-java -jar jackrabbit-standalone-2.2.7-jackalope-SNAPSHOT.jar --port 8888
+java -jar jackrabbit-standalone-*.jar --port 8888
 </code>
 </pre>
+
+For unix systems, you can get the start-stop script for /etc/init.d from http://wiki.apache.org/jackrabbit/JackrabbitStandalone
 
 <h2>Populating sample content</h2>
 
