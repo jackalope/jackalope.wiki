@@ -23,7 +23,8 @@ java -jar jackrabbit-standalone-*.jar --port 8888
 </code>
 </pre>
 
-For unix systems, you can get the start-stop script for /etc/init.d from http://wiki.apache.org/jackrabbit/JackrabbitStandalone
+For unix systems, you can get the start-stop script for /etc/init.d from "http://wiki.apache.org/jackrabbit/JackrabbitStandalone
+":http://wiki.apache.org/jackrabbit/JackrabbitStandalone
 
 <h2>Populating sample content</h2>
 
