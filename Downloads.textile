@@ -5,6 +5,7 @@ h2. Source Code
 * Clone the project with git by running:
 ```
 git clone git://github.com/jackalope/jackalope.git
+cd jackalope/
 git submodule init
 git submodule update
 ```
