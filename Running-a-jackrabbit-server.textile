@@ -28,7 +28,7 @@ For unix systems, you can get the start-stop script for /etc/init.d from "http:/
 
 <h2>Populating sample content</h2>
 
-Jackrabbit provides a web interface running on http://localhost:8080 (change the port with your own if needed). In the "default workspace" part on the left you'll find a "Populate" link. Go there and populate your workspace with some sample contents. Note that this will not be useable with the Cmf bundles from the sandbox.
+Jackrabbit provides a web interface running on http://localhost:8080 (change the port with your own if needed). In the "default workspace" part on the left you'll find a "Populate" link. You can go there and populate your workspace with some sample contents. Note that this content will not be useable with the Symfony Cmf.
 
 Here you go! You have a working JCR backend on your computer.
 
