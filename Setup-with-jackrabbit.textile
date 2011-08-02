@@ -13,7 +13,7 @@ Unpack and copy the tests directory into your jackrabbit/workspaces/ directory. 
 h3. Running the tests
 * Make sure jackrabbit is running.
 * In the root folder, run ```phpunit -c tests/phpunit_jackrabbit.xml.dist```. If you need to adjust configuration, copy that dist file to phpunit.xml.
-* Normally the tests are kept in a non-failing state
+* Normally the tests are kept in a non-failing state. If you get errors or failures, compare the result to the bamboo reports linked at the [[Home]] page of this wiki.
 
 
 
