@@ -28,6 +28,8 @@ A list of open tasks and bugs is here: https://jira.liip.ch/browse/JACK
 Please announce yourself on the mailing list jackalope-dev@googlegroups.com to avoid duplicated work.
 A good entry point is checking for skipped or incomplete tests in tests/inc/JackrabbitImplementationLoader.php and tests/inc/DoctrineDBALImplementationLoader.php. Try to uncomment the test you want to run - you might need to implement or fix the test as well in the phpcr-api-tests repository - and then implement the functionality.
 
+There is an [technical introduction](https://github.com/jackalope/jackalope/blob/master/doc/architecture.md) to get you started how Jackalope is built up.
+
 # Background
 
 Jackalope builds a bridge between the Content Repository as a critical piece of enterprise IT (i.e. the Java world) and the world of agile web development with PHP. This best-of-breed approach offers enterprises a unique way to sustainably connect to today's largely PHP-driven world of social media, mashups and to a wide area of lean, light-weight frontend technologies.
