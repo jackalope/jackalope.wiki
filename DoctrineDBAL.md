@@ -25,74 +25,23 @@ After checking out the Jackalope project and updating the git submodule you have
     git clone git://github.com/jackalope/jackalope.git jackalope
     cd jackalope
     git submodule update --init
-    git checkout DoctrineDBAL
 
 ## Development: API-Test workflow
 
-The API-Testsuite has hooks to implement your own fixture loader, which Doctrine does. Since the original API testsuite used JCR Document and SystemViews the converter script ``api-test/convert_doctrine_fixtures.php`` helps with this task. The converted fixtures are written into **api-test/fixtures/doctrine**. The converted fixtures are committed into the repository and only have to be updated if the Document and SystemView fixtures change.
+The API-Testsuite has hooks to implement your own fixture loader, which Doctrine does. Since the original API testsuite used JCR Document and SystemViews the converter script ``tests/convert_doctrine_fixtures.php`` helps with this task. The converted fixtures are written into **tests/fixtures/doctrine**. The converted fixtures are not tracked in the repository, you should regenerate them whenever the fixtures in tests/phpcr-api/fixtures change.
 
-### Create PHPUnit Configuration doctrine.xml 
+### Create PHPUnit Configuration
 
-Put the follwing doctrine.xml into api-test/, adjust the pathes to Doctrine Common and DBAL.
-
-Example:
-
-    <phpunit backupGlobals="false"
-             backupStaticAttributes="false"
-             colors="false"
-             convertErrorsToExceptions="true"
-             convertNoticesToExceptions="true"
-             convertWarningsToExceptions="true"
-             processIsolation="false"
-             stopOnFailure="false"
-             syntaxCheck="false"
-             bootstrap="bootstrap_doctrine.php">
-        <php>
-            <var name="phpcr.user" value="admin" />
-            <var name="phpcr.pass" value="admin" />
-            <var name="phpcr.workspace" value="tests" />
-            <!-- Path to Doctrine stuff for transport -->
-            <var name="phpcr.doctrine.loader" value="path/to/doctrine-common/lib/Doctrine/Common/ClassLoader.php" />
-            <var name="phpcr.doctrine.commondir" value="path/to/doctrine-common/lib" />
-            <var name="phpcr.doctrine.dbaldir" value="path/to/doctrine-dbal/lib" />
-            <var name="phpcr.doctrine.dbal.driver" value="pdo_mysql" />
-            <var name="phpcr.doctrine.dbal.username" value="root" />
-            <var name="phpcr.doctrine.dbal.password" value="" />
-            <var name="phpcr.doctrine.dbal.dbname" value="phpcr_tests" />
-        </php>
-
-        <testsuites>
-            <testsuite name="phpcr">
-                <directory>suite/tests/</directory>
-            </testsuite>
-        </testsuites>
-
-        <filter>
-            <whitelist>
-                <directory>../</directory>
-                <exclude>
-                    <directory>../tests</directory>
-                    <directory>.</directory>
-                    <file>../src/jackalope/transport/curl.php</file>
-                </exclude>
-            </whitelist>
-        </filter>
-    </phpunit>
+There is a phpunit_doctrinedbal.xml.dist file in the tests/ folder. Copy that to phpunit.xml and adjust settings as you need them.
 
 ### Running the tests
 
 You can run the api-tests by calling:
 
-    cd api-test
-    phpunit -c doctrine.xml 
+    cd tests
+    phpunit -c phpunit.xml phpcr-api/
 
-This will likely cause fatal errors, so you have to restrict the running to specific (already working) directories:
-
-    phpunit -c doctrine.xml suite/tests/04_Connecting
-    phpunit -c doctrine.xml suite/tests/05_Reading
-    phpunit -c doctrine.xml suite/tests/10_Writing
-
-Also here there might be fatal errors and lots of failures. Don't be shocked, but we need to catch up with all the features of JCR/Apache Jackalope here to get the failure count down.
+There might occasionally be fatal errors and lots of failures. Don't be shocked, but we need to catch up with all the features the Jackrabbit backend provides to get the failure count down.
 
 ## Transport Architecture
 
