@@ -6,49 +6,14 @@ h2. Source Code
 ```
 git clone git://github.com/jackalope/jackalope.git
 cd jackalope/
-git submodule init
-git submodule update
+git submodule update --init --recursive
 ```
 
 * You can also download the latest source of project in either "zip":http://github.com/jackalope/jackalope/zipball/master or "tar":http://github.com/jackalope/jackalope/tarball/master formats.
 
-h2. Setup Jackrabbit
+h2. Setup
 
-See [[Running a Jackrabbit server]]
+The setup of the backend depends on the implementation you want to use:
 
-The default configuration assumes that jackrabbit runs on localhost, port 8080.
-
-h3. Test workspace
-* *Either follow the "Jackrabbit Doc":http://jackrabbit.apache.org/jackrabbit-configuration.html#JackrabbitConfiguration-Workspaceconfiguration
-* *Or download the test workspace* on the Liip wiki : "https://fosswiki.liip.ch/download/attachments/11501816/test_workspace.tar.bz2":https://fosswiki.liip.ch/download/attachments/11501816/test_workspace.tar.bz2
-
-Unpack and copy the tests directory into your jackrabbit/workspaces/ directory. Then *restart jackrabbit*.
-
-
-h2. Run the tests
-* Make sure jackrabbit is running.
-* *Run phpunit* from the api-tests directory. You might get a very few errors now and then as we are still in development, but the vast majority of tests should succeed.
-
-
-* *Possible errors*
-
-If you get :
-```bash
-FPHP Fatal error:  Uncaught exception 'PHPCR_NoSuchWorkspaceException' with message 'HTTP 409: tests' in /home/fabriceb/dev/sfcmf/jackalope/src/jackalope/transport/DavexClient.php:393
-Stack trace:
-#0 /home/fabriceb/dev/sfcmf/jackalope/src/jackalope/transport/DavexClient.php(104): jackalope\transport\DavexClient->getDomFromBackend('PROPFIND', 'http://localhos...', '<?xml version="...')
-#1 /home/fabriceb/dev/sfcmf/jackalope/src/jackalope/Repository.php(57): jackalope\transport\DavexClient->login(Object(PHPCR_SimpleCredentials), 'tests')
-#2 /home/fabriceb/dev/sfcmf/jackalope/api-test/bootstrap.php(67): jackalope\Repository->login(Object(PHPCR_SimpleCredentials), 'tests')
-#3 /home/fabriceb/dev/sfcmf/jackalope/api-test/suite/inc/baseCase.php(25): getJCRSession(Array)
-#4 [internal function]: jackalope_baseCase::setupBeforeClass()
-#5 /usr/share/php/PHPUnit/Framework/TestSuite.php(648): call_user_func(Array)
-#6 /usr/share/php/PHPUnit/Framework/TestSuite.php(688): PHPUnit_Framework_TestSuite->run(Object(PHPUnit_Framework_TestResult), fa in /home/fabriceb/dev/sfcmf/jackalope/src/jackalope/transport/DavexClient.php on line 393
-```
-Check that you have copied correctly the tests workspace into your jackrabbit/workspace directory *and* that you restarted the jackrabbit server afterwards
-
-h2. Implementation Documentation
-
-To hack on Jackalope, you might want to read the documentation of the protocol used between Jackalope and the Jackrabbit backend. We have 2 files to download:
-
-* [[jcr-webdav.doc|https://fosswiki.liip.ch/download/attachments/11501816/jcr-webdav_read.doc]]
-* [[jcr-webdav-protocol.doc|https://fosswiki.liip.ch/download/attachments/11501816/JCR_Webdav_Protocol.doc]]
+* [[Setup with Jackrabbit]]
+* [[Setup with DoctrineDBAL]]
