@@ -36,12 +36,14 @@ There is a phpunit_doctrinedbal.xml.dist file in the tests/ folder. Copy that to
 
 ### Running the tests
 
-You can run the api-tests by calling:
+You can run the tests by calling:
 
     cd tests
     phpunit -c phpunit.xml phpcr-api/
 
 There might occasionally be fatal errors and lots of failures. Don't be shocked, but we need to catch up with all the features the Jackrabbit backend provides to get the failure count down.
+
+**Read more about the tests in the [README file in the tests folder](https://github.com/jackalope/jackalope/blob/master/tests/README.md)**
 
 ## Transport Architecture
 
