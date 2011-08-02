@@ -16,4 +16,4 @@ h2. Setup
 The setup of the backend depends on the implementation you want to use:
 
 * [[Setup with Jackrabbit]]
-* [[Setup with DoctrineDBAL]]
+* Setup with [[DoctrineDBAL]]
