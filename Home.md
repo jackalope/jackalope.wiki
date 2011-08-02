@@ -15,6 +15,7 @@ We currently work on write support to complete the API, which is pretty far by n
 
 Regarding PHP backends that allow to use Jackalope without any Java component, the upcoming [[JSR-333|http://jira.liip.ch/browse/JSR-333]] might introduce a backend daemon (an apache module?) for JCR that Jackalope could talk to, being even more performant than our current setups with Jackrabbit and Doctrine while at the same time even easier to set up.
 
+# Implementation state - test reports
 There is extensive API testing and unit testing, telling what does work and what not:
 
 * Generic [[PHPCR API Tests|http://bamboo.liip.ch/browse/JACK-API]] - Keep in mind that for the API-Tests, we aim at testing everything, while in reality implementations might not need every special feature.
