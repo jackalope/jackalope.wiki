@@ -34,6 +34,11 @@ The API-Testsuite has hooks to implement your own fixture loader, which Doctrine
 
 There is a phpunit_doctrinedbal.xml.dist file in the tests/ folder. Copy that to phpunit.xml and adjust settings as you need them.
 
+To setup a new mysql database to run the tests against, you can do something like - or use your favorite GUI frontend
+    sudo mysqladmin -u root -p  create jackalope_doctrine
+    echo "grant all privileges on jackalope_doctrine.* to 'jackalope'@'localhost' identified by '1234test'; flush privileges;" | mysql -u root -p
+
+
 ### Running the tests
 
 You can run the tests by calling:
