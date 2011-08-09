@@ -4,7 +4,7 @@ Jackalope's test-driven development aims to provide a full implementation of the
 
 * [[Download and Setup|Downloads]] (both for relational database and for jackrabbit backend)
 * [[Collaboration]]
-* [[FAQ]] | [[Usage Examples]]
+* [[FAQ]] | [[Documentation]]
 * [[License]]
 * [[Links]]
 
