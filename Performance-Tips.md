@@ -6,15 +6,13 @@ Jackalope does a PROPFIND everytime you start a new Session. This first PROPFIND
 
 As the JCR specs expect an exception on $repository->login() if the repository/workspace doesn't exist, we can't just remove it. But we made it optional. Do this
 
-    $cred = new \PHPCR\SimpleCredentials($user, $pass);
-    $factory = new Jackalope\Factory();
-    $transport =  $factory->get('Transport\Davex\Client', array($server));
-    $transport->setCheckLoginOnServer(false);
-    $repo = new \Jackalope\Repository($factory, null, $transport);
+    $parameters['jackalope.check_login_on_server'] = false;
+    ... your other parameters
+    $repository = \Jackalope\RepositoryFactoryJackrabbit::getRepository($parameters);
 
-and that PROPFIND goes away. If the workspace/repo doesn't exist, you will get a proper error later.
+and that PROPFIND goes away. If the workspace/repository doesn't exist or jackrabbit is down, you will get an exception when you first try to actually access it.
 
-# Use getRows if you search for something
+## Use getRows if you search for something
 
 Better do
 
@@ -38,3 +36,8 @@ than
 
 The second one has to do an additional HTTP Call to the jackrabbit server, while the first one gets everything in one call.
 This of course only works, if you know which columns you need
+
+
+## Improve large binaries handling
+
+See [[Sending Expect: 100 continue header]]
