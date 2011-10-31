@@ -21,8 +21,6 @@ There is extensive API testing and unit testing, telling what does work and what
 * Generic [[PHPCR API Tests|http://bamboo.liip.ch/browse/JACK-API]] - Keep in mind that for the API-Tests, we aim at testing everything, while in reality implementations might not need every special feature.
 * [[Unit Tests for the Jackalope implementation|http://bamboo.liip.ch/browse/JACK-JACKOBJ]]
 
-A list of open tasks and bugs is here: https://jira.liip.ch/browse/JACK
-
 ## Contributing
 
 Please announce yourself on the mailing list jackalope-dev@googlegroups.com to avoid duplicated work.
