@@ -5,10 +5,12 @@ See [[Running a Jackrabbit server]]
 The default configuration assumes that jackrabbit runs on localhost, port 8080.
 
 h3. Test workspace
-* *Either follow the "Jackrabbit Doc":http://jackrabbit.apache.org/jackrabbit-configuration.html#JackrabbitConfiguration-Workspaceconfiguration
-* *Or download the test workspace* on the Liip wiki : "https://fosswiki.liip.ch/download/attachments/11501816/test_workspace.tar.bz2":https://fosswiki.liip.ch/download/attachments/11501816/test_workspace.tar.bz2
-
-Unpack and copy the tests directory into your jackrabbit/workspaces/ directory. Then *restart jackrabbit*.
+* To quickly setup a "tests" workspace, start jackrabbit once, shut it down again
+* Duplicate the "default" directory inside the "jackrabbit/workspace" dir that is created on first launch
+* Name the duplicated dir "tests"
+* Change "default" to "tests" inside the workspace.xml in the duplicated directory
+* Start the server again
+* See also "Jackrabbit Doc":http://jackrabbit.apache.org/jackrabbit-configuration.html#JackrabbitConfiguration-Workspaceconfiguration
 
 h3. Running the tests
 * Make sure jackrabbit is running.
