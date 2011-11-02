@@ -9,8 +9,8 @@ You need to set up a tests workspace. The easiest is
 ```
 java -jar jackrabbit-*.jar
 # when it says "Apache Jackrabbit is now running at http://localhost:8080/" ctrl-c to stop
-cp -r jackrabbit/workspace/default jackrabbit/workspace/tests
-edit jackrabbit/workspace/tests/workspace.xml 
+cp -r jackrabbit/workspaces/default jackrabbit/workspace/tests
+edit jackrabbit/workspaces/tests/workspace.xml 
 # change the line <Workspace name="default"> to <Workspace name="tests">
 java -jar jackrabbit-*.jar
 ```
