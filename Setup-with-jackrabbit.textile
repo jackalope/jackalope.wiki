@@ -15,7 +15,7 @@ edit jackrabbit/workspace/tests/workspace.xml
 java -jar jackrabbit-*.jar
 ```
 
-**See also "Jackrabbit Doc":http://jackrabbit.apache.org/jackrabbit-configuration.html#JackrabbitConfiguration-Workspaceconfiguration **
+See also "Jackrabbit Doc":http://jackrabbit.apache.org/jackrabbit-configuration.html#JackrabbitConfiguration-Workspaceconfiguration 
 
 h3. Running the tests
 * Make sure jackrabbit is running.
