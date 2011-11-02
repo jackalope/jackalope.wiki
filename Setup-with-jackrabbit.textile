@@ -5,24 +5,29 @@ See [[Running a Jackrabbit server]]
 The default configuration assumes that jackrabbit runs on localhost, port 8080.
 
 h3. Test workspace
-* To quickly setup a "tests" workspace, start jackrabbit once, shut it down again
-* Duplicate the "default" directory inside the "jackrabbit/workspace" dir that is created on first launch
-* Name the duplicated dir "tests"
-* Change "default" to "tests" inside the workspace.xml in the duplicated directory
-* Start the server again
-* See also "Jackrabbit Doc":http://jackrabbit.apache.org/jackrabbit-configuration.html#JackrabbitConfiguration-Workspaceconfiguration
+You need to set up a tests workspace. The easiest is
+```
+java -jar jackrabbit-*.jar
+# when it says "Apache Jackrabbit is now running at http://localhost:8080/" ctrl-c to stop
+cp -r jackrabbit/workspace/default jackrabbit/workspace/tests
+edit jackrabbit/workspace/tests/workspace.xml 
+# change the line <Workspace name="default"> to <Workspace name="tests">
+java -jar jackrabbit-*.jar
+```
+
+**See also "Jackrabbit Doc":http://jackrabbit.apache.org/jackrabbit-configuration.html#JackrabbitConfiguration-Workspaceconfiguration **
 
 h3. Running the tests
 * Make sure jackrabbit is running.
 * In the root folder, run ```phpunit -c tests/phpunit_jackrabbit.xml.dist```. If you need to adjust configuration, copy that dist file to phpunit.xml.
 * Normally the tests are kept in a non-failing state. If you get errors or failures, compare the result to the bamboo reports linked at the [[Home]] page of this wiki.
 
-**Read more about the tests in the [README file in the tests folder](https://github.com/jackalope/jackalope/blob/master/tests/README.md)**
+**Read more about the tests in the "README file in the tests folder":https://github.com/jackalope/jackalope/blob/master/tests/README.md **
 
 
 h2. Implementation Documentation
 
 To hack on Jackalope, you might want to read the documentation of the protocol used between Jackalope and the Jackrabbit backend. We have 2 files to download:
 
-* [[jcr-webdav.doc|https://fosswiki.liip.ch/download/attachments/11501816/jcr-webdav_read.doc]]
-* [[jcr-webdav-protocol.doc|https://fosswiki.liip.ch/download/attachments/11501816/JCR_Webdav_Protocol.doc]]
+* "jcr-webdav.doc":https://fosswiki.liip.ch/download/attachments/11501816/jcr-webdav_read.doc
+* "jcr-webdav-protocol.doc":https://fosswiki.liip.ch/download/attachments/11501816/JCR_Webdav_Protocol.doc
