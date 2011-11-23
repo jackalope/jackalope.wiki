@@ -18,7 +18,7 @@ Regarding PHP backends that allow to use Jackalope without any Java component, t
 # Implementation state - test reports
 There is extensive API testing and unit testing, telling what does work and what not. It is run automatically by travis:
 
-Jackalope [![Build Status](https://secure.travis-ci.org/jackalope/jackalope.png)](http://travis-ci.org/jackalope/jackalope)
+[![Build Status](https://secure.travis-ci.org/jackalope/jackalope.png)](http://travis-ci.org/jackalope/jackalope)
 
 ## Contributing
 
