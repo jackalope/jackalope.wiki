@@ -2,7 +2,7 @@ Jackalope is an open source PHP implementation of the [[PHPCR API|https://github
 
 Jackalope's test-driven development aims to provide a full implementation of the PHPCR API. The main backends are relational databases supported by the Doctrine library and the Apache Jackrabbit JCR server.
 
-* [[Download and Setup|Downloads]] (both for relational database and for jackrabbit backend)
+* Download and Setup for both relational database and jackrabbit backend are described in the repository [README file](https://github.com/jackalope/jackalope/blob/master/README.md)
 * [[Collaboration]]
 * [[FAQ]] | [[Documentation]]
 * [[License]]
@@ -16,10 +16,9 @@ We currently work on write support to complete the API, which is pretty far by n
 Regarding PHP backends that allow to use Jackalope without any Java component, the upcoming [[JSR-333|http://jira.liip.ch/browse/JSR-333]] might introduce a backend daemon (an apache module?) for JCR that Jackalope could talk to, being even more performant than our current setups with Jackrabbit and Doctrine while at the same time even easier to set up.
 
 # Implementation state - test reports
-There is extensive API testing and unit testing, telling what does work and what not:
+There is extensive API testing and unit testing, telling what does work and what not. It is run automatically by travis:
 
-* Generic [[PHPCR API Tests|http://bamboo.liip.ch/browse/JACK-API]] - Keep in mind that for the API-Tests, we aim at testing everything, while in reality implementations might not need every special feature.
-* [[Unit Tests for the Jackalope implementation|http://bamboo.liip.ch/browse/JACK-JACKOBJ]]
+Jackalope [![Build Status](https://secure.travis-ci.org/jackalope/jackalope.png)](http://travis-ci.org/jackalope/jackalope)
 
 ## Contributing
 
