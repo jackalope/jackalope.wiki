@@ -2,10 +2,7 @@
 
 Make sure you have a Java Virtual Machine installed on your computer. If not, you can grab one from here: "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
 
-Download the latest version of Jackrabbit from here
-"http://patched-jackrabbit.s3-website-eu-west-1.amazonaws.com/":http://patched-jackrabbit.s3-website-eu-west-1.amazonaws.com/
-
-(the 2.2.x / 2.3.x branch of apache doesn't have some critical patches we need, see "README.jackalope.patches.md":https://github.com/jackalope/jackrabbit/blob/2.2-jackalope/README.jackalope.patches.md for the details - at some point this info will be outdated and you can hopefully just use the stock jackrabbit-2.4)
+Download the latest version of Jackrabbit from here http://jackrabbit.apache.org/downloads.html (currently (2012-01-04) you need at least version 2.3.6. If you *really* need to run an old version of Jackalope, please see at the bottom.
 
 Then, in the folder where you downloaded the .jar file, just launch it
 
@@ -41,3 +38,9 @@ In the "default workspace" part you'll find a "Browse" link. Just put any userna
 There's a PHP application called phpcrbrowser, which allows you to browse your jackrabbit repository within a browser a little bit more convenient than the method provided by Jackrabbit. Get it at "https://github.com/symfony-cmf/phpcrbrowser":https://github.com/symfony-cmf/phpcrbrowser
 
 It's written in Liip's "old" framework Okapi, but uses Jackalope as the transport layer. 
+
+<h2>Archived: Patched Jackrabbit</h2>
+
+For a while, we provided our own compiles of jackrabbit with some patches we needed for davex to properly work. As of 2.3.6, all those patches have been merged into the official release. The old custom jackrabbits can still be downloaded here: "http://patched-jackrabbit.s3-website-eu-west-1.amazonaws.com/":http://patched-jackrabbit.s3-website-eu-west-1.amazonaws.com/
+
+See "README.jackalope.patches.md":https://github.com/jackalope/jackrabbit/blob/2.2-jackalope/README.jackalope.patches.md for details about which patches are in there.
