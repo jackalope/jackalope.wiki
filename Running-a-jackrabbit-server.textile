@@ -2,8 +2,7 @@
 
 Make sure you have a Java Virtual Machine installed on your computer. If not, you can grab one from here: "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
 
-Download the latest version of Jackrabbit from the "Jackrabbit Downloads page":http://jackrabbit.apache.org/downloads.html 
-Currently (2012-01-04) you need at least version 2.3.6. If you *really* need to run an old version of Jackalope, please see at the bottom of this page.
+Download the latest version (2.3 "unstable" resp. 2.4 once it becomes available) of Jackrabbit from the "Jackrabbit Downloads page":http://jackrabbit.apache.org/downloads.html 
 
 Then, in the folder where you downloaded the .jar file, just launch it
 
