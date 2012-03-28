@@ -2,7 +2,7 @@
 
 Make sure you have a Java Virtual Machine installed on your computer. If not, you can grab one from here: "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
 
-Download the latest version (2.3 "unstable" resp. 2.4 once it becomes available) of Jackrabbit from the "Jackrabbit Downloads page":http://jackrabbit.apache.org/downloads.html 
+Download the latest 2.4.X - version of Jackrabbit from the "Jackrabbit Downloads page":http://jackrabbit.apache.org/downloads.html 
 
 Then, in the folder where you downloaded the .jar file, just launch it
 
@@ -20,8 +20,7 @@ java -jar jackrabbit-standalone-*.jar --port 8888
 </code>
 </pre>
 
-For unix systems, you can get the start-stop script for /etc/init.d from "http://wiki.apache.org/jackrabbit/JackrabbitStandalone
-":http://wiki.apache.org/jackrabbit/JackrabbitStandalone
+For unix systems, you can get the start-stop script for /etc/init.d from "Jackrabbit-startup-script":https://github.com/sixty-nine/Jackrabbit-startup-script
 
 <h2>Populating sample content</h2>
 
