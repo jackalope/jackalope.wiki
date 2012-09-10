@@ -16,6 +16,8 @@ Jackrabbit needs to be configured for tomcat and mysql. There are three files th
 
 ### repository.xml
 
+
+
 ### boostrap.properties
 
 ### web.xml  
