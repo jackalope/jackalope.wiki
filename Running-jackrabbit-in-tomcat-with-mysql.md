@@ -1,4 +1,4 @@
-## Prerequistes
+## Prerequisites
 
 This documentation assumes you have an environment with the following infrastructure:
 
@@ -63,5 +63,16 @@ with
 You can find an already moodified file here: <https://github.com/jackalope/jackalope/wiki/files/repository.xml>
 
 ### boostrap.properties
+
+In order to tell the web application where the repository is located we need to tell it in the file 'bootstrap.properties'. 
+
+The most important line is
+
+```
+# point this to your custom repository.xml
+repository.config=/opt/jackrabbit/repository.xml
+```
+
+Here is a complete version of the file <https://github.com/jackalope/jackalope/wiki/files/bootstrap.properties>
 
 ### web.xml  
