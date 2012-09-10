@@ -94,3 +94,7 @@ Look for `bootstrap-config` in the web.xml and point it to your bootstrap.proper
 ```
 
 Find a usable file here: <https://github.com/jackalope/jackalope/wiki/files/web.xml>  
+
+## Putting it all together
+
+Place repository.xml and bootstrap.properties in the file you created before (Prerequisites, step 3). Place the jackrabbit war file in tomcat's webapps directory (optionally renaming it to jackrabbit.war as the war's filename will be the context (part of the url) of the web application.
