@@ -46,9 +46,10 @@ and
     <param name="url" value="jdbc:derby:${rep.home}/version/db;create=true"/>
     <param name="schemaObjectPrefix" value="version_"/>
 </PersistenceManager>
-````
+```
 
 with
+
 ```
 <PersistenceManager class="org.apache.jackrabbit.core.persistence.pool.MySqlPersistenceManager">
     <param name="url" value="jdbc:mysql://127.0.0.1:3306/jackrabbit"/> <!-- use your database setup -->
