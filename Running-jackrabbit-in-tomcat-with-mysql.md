@@ -39,6 +39,26 @@ and replace the definition with
 </PersistenceManager>
 ```
 
+and 
+
+```
+<PersistenceManager class="org.apache.jackrabbit.core.persistence.pool.DerbyPersistenceManager">
+    <param name="url" value="jdbc:derby:${rep.home}/version/db;create=true"/>
+    <param name="schemaObjectPrefix" value="version_"/>
+</PersistenceManager>
+````
+
+with
+```
+<PersistenceManager class="org.apache.jackrabbit.core.persistence.pool.MySqlPersistenceManager">
+    <param name="url" value="jdbc:mysql://127.0.0.1:3306/jackrabbit"/> <!-- use your database setup -->
+    <param name="user" value="jackrabbit" />                           <!-- use your database user -->
+    <param name="password" value="jackrabbit" />                       <!-- use your database user's password -->
+    <param name="schema" value="mysql"/>
+    <param name="schemaObjectPrefix" value="pm_vs_"/>
+</PersistenceManager>
+```
+
 ### boostrap.properties
 
 ### web.xml  
