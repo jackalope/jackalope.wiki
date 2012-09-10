@@ -8,7 +8,11 @@ This documentation assumes you have an environment with the following infrastruc
 
 ## Get jackrabbit
 
-In order to run jackrabbit as a web application in tomcat you need to get the jackrabbit war file (jackrabbit-webapp-2.4.X.war, http://www.apache.org/dyn/closer.cgi/jackrabbit/2.4.3/jackrabbit-webapp-2.4.3.war), jcr-2.0.jar (http://download.oracle.com/otndocs/jcp/content_repository-2.0-fr-oth-JSpec/) and mysql-connector-java.jar (http://dev.mysql.com/downloads/connector/j/).
+In order to run jackrabbit as a web application in tomcat you need to get
+
+* the jackrabbit war file, jackrabbit-webapp-2.4.X.war (http://www.apache.org/dyn/closer.cgi/jackrabbit/2.4.3/jackrabbit-webapp-2.4.3.war)
+* jcr-2.0.jar (http://download.oracle.com/otndocs/jcp/content_repository-2.0-fr-oth-JSpec/)
+* mysql-connector-java.jar (http://dev.mysql.com/downloads/connector/j/)
 
 ## Setup
 
@@ -97,4 +101,8 @@ Find a usable file here: <https://github.com/jackalope/jackalope/wiki/files/web.
 
 ## Putting it all together
 
-Place repository.xml and bootstrap.properties in the file you created before (Prerequisites, step 3). Place the jackrabbit war file in tomcat's webapps directory (optionally renaming it to jackrabbit.war as the war's filename will be the context (part of the url) of the web application.
+1. Place repository.xml and bootstrap.properties in the file you created before (Prerequisites, step 3). 
+2. Place the jackrabbit war file in tomcat's webapps directory (optionally renaming it to jackrabbit.war as the war's filename will be part of the url of the web application). 
+3. Put jcr-2.0.jar and mysql-connector-java.jar in tomcat's lib directory (/usr/share/tomcat6/lib on Ubuntu).
+4. Start or restart tomcat (`sudo service tomcat6 restart` on Ubuntu). Once tomcat is running it will unpack the war file and put its content to the jackrabbit directory below webapps. 
+5. Stop tomcat (`sudo service tomcat6 stop` on Ubuntu) and put your web.xml file in webapps/jackrabbit/WEB-INF replacing the existing (or edit the existing file as described above).
