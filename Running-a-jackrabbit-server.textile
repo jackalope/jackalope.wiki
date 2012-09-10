@@ -44,4 +44,4 @@ For a while, we provided our own compiles of jackrabbit with some patches we nee
 
 See "README.jackalope.patches.md":https://github.com/jackalope/jackrabbit/blob/2.2-jackalope/README.jackalope.patches.md for details about which patches are in there.
 
-_For a setup to run jackrabbit with tomcat and mysql see https://github.com/jackalope/jackalope/wiki/Running-jackrabbit-in-tomcat-with-mysql_
+_For a setup to run jackrabbit with tomcat and mysql see "https://github.com/jackalope/jackalope/wiki/Running-jackrabbit-in-tomcat-with-mysql":https://github.com/jackalope/jackalope/wiki/Running-jackrabbit-in-tomcat-with-mysql_
