@@ -12,5 +12,11 @@ In order to run jackrabbit as a web application in tomcat you need to get the ja
 
 ## Setup
 
-  
+Jackrabbit needs to be configured for tomcat and mysql. There are three files that need to be created or modified.
+
+### repository.xml
+
+### boostrap.properties
+
+### web.xml  
 
