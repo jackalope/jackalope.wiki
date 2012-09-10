@@ -106,3 +106,4 @@ Find a usable file here: <https://github.com/jackalope/jackalope/wiki/files/web.
 3. Put jcr-2.0.jar and mysql-connector-java.jar in tomcat's lib directory (/usr/share/tomcat6/lib on Ubuntu).
 4. Start or restart tomcat (`sudo service tomcat6 restart` on Ubuntu). Once tomcat is running it will unpack the war file and put its content to the jackrabbit directory below webapps. 
 5. Stop tomcat (`sudo service tomcat6 stop` on Ubuntu) and put your web.xml file in webapps/jackrabbit/WEB-INF replacing the existing (or edit the existing file as described above).
+6. Start tomcat. Jackrabbit can now be reached at http://localhost:8080/jackrabbit (or whatever port your tomcat is running on).
