@@ -75,4 +75,22 @@ repository.config=/opt/jackrabbit/repository.xml
 
 Here is a complete version of the file <https://github.com/jackalope/jackalope/wiki/files/bootstrap.properties>
 
-### web.xml  
+### web.xml
+
+The last thing we need to do is tell the web application where bootstrap.properties is. This is done in the web.xml file:
+
+Look for `bootstrap-config` in the web.xml and point it to your bootstrap.properties:
+
+```
+<init-param>
+    <param-name>bootstrap-config</param-name>
+    <param-value>/opt/jackrabbit/bootstrap.properties</param-value>  <!-- replace with your location -->
+    <description>
+        Property file that hold the same initialization properties than
+        the init-params below. If a parameter is specified in both
+        places the one in the bootstrap-config wins.
+    </description>
+</init-param>
+```
+
+Find a usable file here: <https://github.com/jackalope/jackalope/wiki/files/web.xml>  
