@@ -60,7 +60,7 @@ with
 </PersistenceManager>
 ```
 
-You can find an already moodified file here: </jackalope/jackalope/wiki/files/repository.xml>
+You can find an already moodified file here: <https://github.com/jackalope/jackalope/wiki/files/repository.xml>
 
 ### boostrap.properties
 
