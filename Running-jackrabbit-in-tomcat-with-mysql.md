@@ -20,16 +20,16 @@ To get jackrabbit running with mysql you need to customize the standard reposito
 
 Look for all elements with PersistencyManager:
 
-`
+```
 <PersistenceManager class="org.apache.jackrabbit.core.persistence.pool.DerbyPersistenceManager">
     <param name="url" value="jdbc:derby:${wsp.home}/db;create=true"/>
     <param name="schemaObjectPrefix" value="${wsp.name}_"/>
 </PersistenceManager>
-`
+```
 
 and replace the definition with
 
-`
+```
 <PersistenceManager class="org.apache.jackrabbit.core.persistence.pool.MySqlPersistenceManager">
     <param name="url" value="jdbc:mysql://127.0.0.1:3306/jackrabbit"/> <!-- use your database setup -->
     <param name="user" value="jackrabbit" />                           <!-- use your database user -->
@@ -37,7 +37,7 @@ and replace the definition with
     <param name="schema" value="mysql"/>
     <param name="schemaObjectPrefix" value="pm_ws_${wsp.name}_"/>
 </PersistenceManager>
-`
+```
 
 ### boostrap.properties
 
