@@ -38,6 +38,10 @@ The second one has to do an additional HTTP Call to the jackrabbit server, while
 This of course only works, if you know which columns you need
 
 
-## Improve large binaries handling
+## Large binaries handling
 
-See [[Sending Expect: 100 continue header]]
+By default Jackalope enables a stream wrapper for all binaries. As a result binary data is lazy loaded. If you always need to read the binary data you can disable this
+
+    $parameters['jackalope.disable_stream_wrapper'] = false;
+    ... your other parameters
+    $repository = \Jackalope\RepositoryFactoryJackrabbit::getRepository($parameters);
