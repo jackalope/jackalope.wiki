@@ -107,3 +107,55 @@ Find a usable file here: <https://github.com/jackalope/jackalope/wiki/files/web.
 4. Start or restart tomcat (`sudo service tomcat6 restart` on Ubuntu). Once tomcat is running it will unpack the war file and put its content to the jackrabbit directory below webapps. 
 5. Stop tomcat (`sudo service tomcat6 stop` on Ubuntu) and put your web.xml file in webapps/jackrabbit/WEB-INF replacing the existing (or edit the existing file as described above).
 6. Start tomcat. Jackrabbit can now be reached at http://localhost:8080/jackrabbit (or whatever port your tomcat is running on).
+
+##Index Data Ignoring Accent Symbols
+######This is really usefull in Searchs. For example if you are looking for a Title like "WóW" you could find it looking for "WoW", this, simply replace accented symbol for it's not accent one. Doesn't modify any of your stored data.
+
+1. We need to tell tomcat to use a new Analyzer for indexing. So we create in a new project or whatever a new java file with this content.
+```java
+package org;
+import java.io.Reader;
+import org.apache.lucene.analysis.Analyzer;
+import org.apache.lucene.analysis.ISOLatin1AccentFilter;
+import org.apache.lucene.analysis.LowerCaseFilter;
+import org.apache.lucene.analysis.TokenStream;
+import org.apache.lucene.analysis.standard.StandardFilter;
+import org.apache.lucene.analysis.standard.StandardTokenizer;
+import org.apache.lucene.util.*;
+@SuppressWarnings("deprecation")
+public class MyAnalyzer extends Analyzer
+{
+   @Override
+   public TokenStream tokenStream(String arg0, Reader arg1)
+   {
+      StandardTokenizer tokenStream = new StandardTokenizer(Version.LUCENE_30,arg1); 
+      TokenStream result = new StandardFilter(tokenStream);
+      result = new LowerCaseFilter(result);
+      result = new ISOLatin1AccentFilter(result);
+      return result;
+   }
+}
+
+```
+
+2. After compiling this file we need to copy the class file to jackrabbit WEB-INF classes directory, in the propper folder, in this example we copy it to ``` /whereveryourtoumcatisinstalled/tomcat6/webapps/jackrabbit/WEB-INF/classes/org/MyAnalyzer.class ```
+
+3. Jackrrabit needs to know that we will use our Analyzer as default, so, we will modify ``` /whereveryourtoumcatisinstalled/tomcat6/jackrabbit/workspaces/default/workspace.xml ```
+
+We are only adding this ``` <param name="analyzer" value="org.MyAnalyzer"/>  ```
+
+So, it will look like this
+``` 
+         <SearchIndex class="org.apache.jackrabbit.core.query.lucene.SearchIndex">
+            <param name="path" value="${wsp.home}/index"/>
+            <param name="supportHighlighting" value="true"/>
+           <param name="analyzer" value="org.MyAnalyzer"/> <!--The added Code -->
+        </SearchIndex>
+```
+
+4. We are almost DONE, for last we need to erased existing index data and restart tomcat service for force an index reload.
+```
+rm whereveryourtoumcatisinstalled/tomcat6/jackrabbit/repository/index/ -rf
+rm whereveryourtoumcatisinstalled/tomcat6/jackrabbit/workspaces/default/index/ -rf
+service tomcat6 restart 
+```
