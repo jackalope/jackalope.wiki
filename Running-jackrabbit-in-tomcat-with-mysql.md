@@ -142,9 +142,9 @@ public class MyAnalyzer extends Analyzer
 
 3. Jackrrabit needs to know that we will use our Analyzer as default, so, we will modify ``` /whereveryourtoumcatisinstalled/tomcat6/jackrabbit/workspaces/default/workspace.xml ```
 
-We are only adding this ``` <param name="analyzer" value="org.MyAnalyzer"/>  ```
+ We are only adding this ``` <param name="analyzer" value="org.MyAnalyzer"/>  ```
 
-So, it will look like this
+ So, it will look like this
 ``` 
          <SearchIndex class="org.apache.jackrabbit.core.query.lucene.SearchIndex">
             <param name="path" value="${wsp.home}/index"/>
