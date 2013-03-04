@@ -104,9 +104,10 @@ Find a usable file here: <https://github.com/jackalope/jackalope/wiki/files/web.
 1. Place repository.xml and bootstrap.properties in the file you created before (Prerequisites, step 3). 
 2. Place the jackrabbit war file in tomcat's webapps directory (optionally renaming it to jackrabbit.war as the war's filename will be part of the url of the web application). 
 3. Put jcr-2.0.jar and mysql-connector-java.jar in tomcat's lib directory (/usr/share/tomcat6/lib on Ubuntu).
-4. Start or restart tomcat (`sudo service tomcat6 restart` on Ubuntu). Once tomcat is running it will unpack the war file and put its content to the jackrabbit directory below webapps. 
-5. Stop tomcat (`sudo service tomcat6 stop` on Ubuntu) and put your web.xml file in webapps/jackrabbit/WEB-INF replacing the existing (or edit the existing file as described above).
-6. Start tomcat. Jackrabbit can now be reached at http://localhost:8080/jackrabbit (or whatever port your tomcat is running on).
+4. File permissions: Make sure the user Tomcat is running under (e.g. tomcat6) can read all the files installed in steps 1-3.
+5. Start or restart tomcat (`sudo service tomcat6 restart` on Ubuntu). Once tomcat is running it will unpack the war file and put its content to the jackrabbit directory below webapps. 
+6. Stop tomcat (`sudo service tomcat6 stop` on Ubuntu) and put your web.xml file in webapps/jackrabbit/WEB-INF replacing the existing (or edit the existing file as described above).
+7. Start tomcat. Jackrabbit can now be reached at http://localhost:8080/jackrabbit (or whatever port your tomcat is running on).
 
 ##Index Data Ignoring Accent Symbols
 ######This is really usefull in Searchs. For example if you are looking for a Title like "WóW" you could find it looking for "WoW", this, simply replace accented symbol for it's not accent one. Doesn't modify any of your stored data.
