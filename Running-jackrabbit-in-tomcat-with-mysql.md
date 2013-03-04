@@ -20,9 +20,9 @@ Jackrabbit needs to be configured for tomcat and mysql. There are three files th
 
 ### repository.xml
 
-To get jackrabbit running with mysql you need to customize the standard repository.xml. You need to setup a PersistencyManager to use mysql:
+To get jackrabbit running with mysql you need to customize the standard repository.xml. You need to set up a PersistenceManager to use mysql:
 
-Look for all elements with PersistencyManager:
+Look for all elements with PersistenceManager:
 
 ```
 <PersistenceManager class="org.apache.jackrabbit.core.persistence.pool.DerbyPersistenceManager">
@@ -64,7 +64,7 @@ with
 </PersistenceManager>
 ```
 
-You can find an already moodified file here: <https://github.com/jackalope/jackalope/wiki/files/repository.xml>
+You can find an already modified file here: <https://github.com/jackalope/jackalope/wiki/files/repository.xml>
 
 ### boostrap.properties
 
