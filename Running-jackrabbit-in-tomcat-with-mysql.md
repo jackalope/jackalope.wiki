@@ -6,15 +6,18 @@ This documentation assumes you have an environment with the following infrastruc
 
 1. You have tomcat installed and you know where the webapps directory is (e.g. /var/lib/tomcat6/webapps on Ubuntu).
 2. You have a mysql database setup, know the database's name and have a database user (that can create tables in the database).
-3. You have created a directory somewhere for jackrabbit (e.g. /opt/jackrabbit) 
 
-## Get jackrabbit
+## Install java libraries
 
-In order to run jackrabbit as a web application in tomcat you need to get
+Install the following two .jar files into tomcat's lib directory (/usr/share/tomcat6/lib on Ubuntu).
 
-* the jackrabbit war file, jackrabbit-webapp-2.4.X.war (http://www.apache.org/dyn/closer.cgi/jackrabbit/2.4.3/jackrabbit-webapp-2.4.3.war)
 * jcr-2.0.jar (http://download.oracle.com/otndocs/jcp/content_repository-2.0-fr-oth-JSpec/)
-* mysql-connector-java.jar (http://dev.mysql.com/downloads/connector/j/)
+* mysql-connector-java.jar (http://dev.mysql.com/downloads/connector/j/ , needs you to sign up)
+
+Find the right version of the jackrabbit-webapp-X.war file from https://jackrabbit.apache.org/downloads.html e.g. http://www.apache.org/dyn/closer.cgi/jackrabbit/2.6.1/jackrabbit-webapp-2.6.1.war. Anything above 2.4 should be fine.
+Then place that file into the webapp directory (e.g. /var/lib/tomcat6/webapps) and rename it to jackrabbit.war as that filename will be part of the url of the web application. 
+
+Make sure all 3 files are readable by the tomcat user.
 
 ## Setup
 
@@ -103,13 +106,11 @@ Find a usable file here: <https://github.com/jackalope/jackalope/wiki/files/web.
 
 ## Putting it all together
 
-1. Place repository.xml and bootstrap.properties in the file you created before (Prerequisites, step 3). 
-2. Place the jackrabbit war file in tomcat's webapps directory (optionally renaming it to jackrabbit.war as the war's filename will be part of the url of the web application). 
-3. Put jcr-2.0.jar and mysql-connector-java.jar in tomcat's lib directory (/usr/share/tomcat6/lib on Ubuntu).
-4. File permissions: Make sure the user Tomcat is running under (e.g. tomcat6) can read all the files installed in steps 1-3.
-5. Start or restart tomcat (`sudo service tomcat6 restart` on Ubuntu). Once tomcat is running it will unpack the war file and put its content to the jackrabbit directory below webapps. 
-6. Stop tomcat (`sudo service tomcat6 stop` on Ubuntu) and put your web.xml file in webapps/jackrabbit/WEB-INF replacing the existing (or edit the existing file as described above).
-7. Start tomcat. Jackrabbit can now be reached at http://localhost:8080/jackrabbit (or whatever port your tomcat is running on).
+1. Place repository.xml and bootstrap.properties in the jackrabbit directory you created, e.g. /opt/jackrabbit
+2. File permissions: Make sure the user Tomcat is running under (e.g. tomcat6) can read all the archives and the configuration files.
+3. Start or restart tomcat (`sudo service tomcat6 restart` on Ubuntu). Once tomcat is running it will unpack the war file and put its content to the jackrabbit directory below webapps. 
+4. Stop tomcat (`sudo service tomcat6 stop` on Ubuntu) and put your web.xml file in webapps/jackrabbit/WEB-INF replacing the existing (or edit the existing file as described above).
+5. Start tomcat. Jackrabbit can now be reached at http://localhost:8080/jackrabbit (or whatever port your tomcat is running on).
 
 ##Index Data Ignoring Accent Symbols
 ######This is really usefull in Searchs. For example if you are looking for a Title like "WóW" you could find it looking for "WoW", this, simply replace accented symbol for it's not accent one. Doesn't modify any of your stored data.
