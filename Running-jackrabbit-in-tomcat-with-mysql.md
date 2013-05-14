@@ -4,17 +4,18 @@ NOTE: See https://github.com/jackalope/jackalope-jackrabbit/issues/7 for the dis
 
 This documentation assumes you have an environment with the following infrastructure:
 
-1. You have tomcat installed and you know where the webapps directory is (e.g. /var/lib/tomcat6/webapps on Ubuntu).
-2. You have a mysql database setup, know the database's name and have a database user (that can create tables in the database).
+1. You have tomcat installed (e.g. `apt-get install tomcat6`)
+2. You know where the tomcat webapps directory is (e.g. `/var/lib/tomcat6/webapps` on Debian/Ubuntu).
+2. You have a mysql database setup and have the credentials for a database user that can *create tables* in the database.
 
-## Install java libraries
+## Add java libraries
 
 Install the following two .jar files into tomcat's lib directory (/usr/share/tomcat6/lib on Ubuntu).
 
-* jcr-2.0.jar (http://download.oracle.com/otndocs/jcp/content_repository-2.0-fr-oth-JSpec/)
-* mysql-connector-java.jar (http://dev.mysql.com/downloads/connector/j/ , needs you to sign up)
+* **jcr-2.0.jar** (http://download.oracle.com/otndocs/jcp/content_repository-2.0-fr-oth-JSpec/)
+* **mysql-connector-java.jar** (http://dev.mysql.com/downloads/connector/j/ , needs you to sign up)
 
-Find the right version of the jackrabbit-webapp-X.war file from https://jackrabbit.apache.org/downloads.html e.g. http://www.apache.org/dyn/closer.cgi/jackrabbit/2.6.1/jackrabbit-webapp-2.6.1.war. Anything above 2.4 should be fine.
+Find the right version of the **jackrabbit-webapp-X.war** file from https://jackrabbit.apache.org/downloads.html e.g. http://www.apache.org/dyn/closer.cgi/jackrabbit/2.6.1/jackrabbit-webapp-2.6.1.war. Anything above 2.4 should be fine.
 Then place that file into the webapp directory (e.g. /var/lib/tomcat6/webapps) and rename it to jackrabbit.war as that filename will be part of the url of the web application. 
 
 Make sure all 3 files are readable by the tomcat user.
@@ -86,9 +87,9 @@ Here is a complete version of the file <https://github.com/jackalope/jackalope/w
 
 ### web.xml
 
-The last thing we need to do is tell the web application where bootstrap.properties is. This is done in the web.xml file:
+The last thing we need to do is tell the web application where bootstrap.properties is. This is done in the `webapps/jackrabbit/WEB-INF/web.xml` file:
 
-Look for `bootstrap-config` in the web.xml and point it to your bootstrap.properties:
+Look for **all occurences of** `bootstrap-config` in the web.xml and point it to your bootstrap.properties:
 
 ```
 <init-param>
