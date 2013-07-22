@@ -1,5 +1,7 @@
 NOTE: See https://github.com/jackalope/jackalope-jackrabbit/issues/7 for the discussion on having a .rpm package and maybe .deb for jackrabbit with tomcat.
 
+NOTE: On a developer system, the easiest is just running the built-in server with `java -jar jackrabbit-*.jar`
+
 ## Prerequisites
 
 This documentation assumes you have an environment with the following infrastructure:
