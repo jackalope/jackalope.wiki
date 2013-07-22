@@ -1,4 +1,6 @@
-<h2>Installing</h2>
+NOTE: For a production system, see [[Running-jackrabbit-in-tomcat-with-mysql]]
+
+<h2>Developper Installation</h2>
 
 Make sure you have a Java Virtual Machine installed on your computer. If not, you can grab one from here: "http://www.java.com/en/download/manual.jsp":http://www.java.com/en/download/manual.jsp
 
