@@ -1,4 +1,6 @@
-# Performance Tips
+## Avoid having more than 10'000 direct children of one parent
+
+As per http://wiki.apache.org/jackrabbit/Performance this can lead to performance problems.
 
 ## Avoid the first PROPFIND on each session
 
