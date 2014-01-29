@@ -119,7 +119,8 @@ Find a usable file here: <https://github.com/jackalope/jackalope/wiki/files/web.
 ######This is really usefull in Searchs. For example if you are looking for a Title like "WóW" you could find it looking for "WoW", this, simply replace accented symbol for it's not accent one. Doesn't modify any of your stored data.
 
 1. We need to tell tomcat to use a new Analyzer for indexing. So we create in a new project or whatever a new java file with this content.
-```java
+```
+java
 package org;
 import java.io.Reader;
 import org.apache.lucene.analysis.Analyzer;
