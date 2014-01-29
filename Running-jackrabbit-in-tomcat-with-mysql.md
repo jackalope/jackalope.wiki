@@ -10,21 +10,32 @@ This documentation assumes you have an environment with the following infrastruc
 2. You know where the tomcat webapps directory is (e.g. `/var/lib/tomcat6/webapps` on Debian/Ubuntu).
 2. You have a mysql database setup and have the credentials for a database user that can *create tables* in the database.
 
+## Troubleshooting
+
+If something goes wrong, your first point to look at is the tomcat logfile. On debian systems, it is at /var/logs/tomcat6/catalina.out
+
 ## Add java libraries
 
 Install the following two .jar files into tomcat's lib directory (/usr/share/tomcat6/lib on Ubuntu).
 
-* **jcr-2.0.jar** (http://download.oracle.com/otndocs/jcp/content_repository-2.0-fr-oth-JSpec/)
+* **jcr-2.0.jar** (http://download.oracle.com/otndocs/jcp/content_repository-2.0-fr-oth-JSpec/). (Yes, jackrabbit.jar has this bundled, but the .war not, so you need to get it separately.)
 * **mysql-connector-java.jar** (http://dev.mysql.com/downloads/connector/j/ , needs you to sign up)
 
-Find the right version of the **jackrabbit-webapp-X.war** file from https://jackrabbit.apache.org/downloads.html e.g. http://www.apache.org/dyn/closer.cgi/jackrabbit/2.6.1/jackrabbit-webapp-2.6.1.war. Anything above 2.4 should be fine.
+Now install the jackrabbit war (web application archive) file into the webapps folder:
+
+Find the right version of the **jackrabbit-webapp-X.war** file from https://jackrabbit.apache.org/downloads.html e.g. http://www.apache.org/dyn/closer.cgi/jackrabbit/2.6.1/jackrabbit-webapp-2.6.1.war. Anything above 2.4 should be fine. The description below is tested with 2.6.5.
+
 Then place that file into the webapp directory (e.g. /var/lib/tomcat6/webapps) and rename it to jackrabbit.war as that filename will be part of the url of the web application. 
 
-Make sure all 3 files are readable by the tomcat user.
+Make sure both .jar files and the .war file are readable by the tomcat user (e.g. tomcat6 resp tomcat7 on debian).
 
 ## Setup
 
-Jackrabbit needs to be configured for tomcat and mysql. There are three files that need to be created or modified.
+Start or restart tomcat (`sudo service tomcat6 restart` on Ubuntu). Once tomcat is running it will unpack the war file and put its content to the jackrabbit directory below webapps. 
+
+Now surf to localhost:8080/jackrabbit and follow the interactive dialog to create a new repository.
+
+Now stop tomcat again. We need to adjust three files to make tomcat use mysql for storage.
 
 ### repository.xml
 
@@ -109,11 +120,11 @@ Find a usable file here: <https://github.com/jackalope/jackalope/wiki/files/web.
 
 ## Putting it all together
 
-1. Place repository.xml and bootstrap.properties in the jackrabbit directory you created, e.g. /opt/jackrabbit
-2. File permissions: Make sure the user Tomcat is running under (e.g. tomcat6) can read all the archives and the configuration files.
-3. Start or restart tomcat (`sudo service tomcat6 restart` on Ubuntu). Once tomcat is running it will unpack the war file and put its content to the jackrabbit directory below webapps. 
-4. Stop tomcat (`sudo service tomcat6 stop` on Ubuntu) and put your web.xml file in webapps/jackrabbit/WEB-INF replacing the existing (or edit the existing file as described above).
-5. Start tomcat. Jackrabbit can now be reached at http://localhost:8080/jackrabbit (or whatever port your tomcat is running on).
+1. File permissions: Make sure the user Tomcat is running under (e.g. tomcat6) can read all the archives and the configuration files.
+2. Start or restart tomcat (`sudo service tomcat6 restart` on Ubuntu). Once tomcat is running it will unpack the war file and put its content to the jackrabbit directory below webapps. 
+3. Stop tomcat (`sudo service tomcat6 stop` on Ubuntu) and put your web.xml file in webapps/jackrabbit/WEB-INF replacing the existing (or edit the existing file as described above).
+4. Place repository.xml and bootstrap.properties in the jackrabbit directory you created, e.g. /opt/jackrabbit
+5. Start tomcat. Jackrabbit can now be reached at http://localhost:8080/jackrabbit/server (or whatever port your tomcat is running on).
 
 ##Index Data Ignoring Accent Symbols
 ######This is really usefull in Searchs. For example if you are looking for a Title like "WóW" you could find it looking for "WoW", this, simply replace accented symbol for it's not accent one. Doesn't modify any of your stored data.
