@@ -2,4 +2,4 @@
 * Maillist: [[https://groups.google.com/group/jackalope-dev?hl=en]]
 * IRC: irc://irc.freenode.net/jackalope
 * Issuetracker: [[https://jira.liip.ch/browse/JACK]]
-* Continues Integration [[http://bamboo.liip.ch/browse/JACK]]
+* Continuous Integration [[http://bamboo.liip.ch/browse/JACK]]
