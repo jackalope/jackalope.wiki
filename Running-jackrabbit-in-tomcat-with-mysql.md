@@ -33,7 +33,7 @@ Make sure both .jar files and the .war file are readable by the tomcat user (e.g
 
 Start or restart tomcat (`sudo service tomcat6 restart` on Ubuntu). Once tomcat is running it will unpack the war file and put its content to the jackrabbit directory below webapps. 
 
-Shut down tomcat again. Copy the contents of bootstrap.properties into /opt/bootstrap.properties and edit webapps/jackrabbit-<version>/WEB-INF/web.xml to point bootstrap.properties to that file. When not doing this, repository setup will not work.
+Shut down tomcat again. Copy the contents of bootstrap.properties into /opt/jackrabbit/bootstrap.properties (you need to create that directory first) and edit webapps/jackrabbit-<version>/WEB-INF/web.xml to point bootstrap-config to that file. When not doing this, repository setup will not work.
 
 Start tomcat again, and surf to localhost:8080/jackrabbit and say to create a new repository. Jackrabbit will create the repository in /opt/jackrabbit and then complain that it already exists.
 
