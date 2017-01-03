@@ -180,3 +180,9 @@ rm whereveryourtoumcatisinstalled/tomcat6/jackrabbit/repository/index/ -rf
 rm whereveryourtoumcatisinstalled/tomcat6/jackrabbit/workspaces/default/index/ -rf
 service tomcat6 restart 
 ```
+
+If you have other workspaces than the default workspace, also delete those other indexes.
+
+## Backup / Restore
+
+If you need to restore the repository from a backup, you again need to delete the repository/index and workspace/default/index folders.
