@@ -4,7 +4,7 @@ As per http://wiki.apache.org/jackrabbit/Performance this can lead to performanc
 
 ## Avoid the first PROPFIND on each session
 
-Jackalope does a PROPFIND everytime you start a new Session. This first PROPFIND only checks, if the repository exists. Nice for debugging and developing, waste of time in production.
+Jackalope does a PROPFIND everytime you start a new Session. This first PROPFIND only checks if the repository exists. Nice for debugging and developing, waste of time in production.
 
 As the JCR specs expect an exception on $repository->login() if the repository/workspace doesn't exist, we can't just remove it. But we made it optional. Do this
 
